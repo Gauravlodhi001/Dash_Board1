@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+netmiko
+ping3
+pydantic
+cryptography
+sqlalchemy
+pytest
+python-multipart
+python-dotenv
